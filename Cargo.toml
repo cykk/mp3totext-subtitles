@@ -1,0 +1,16 @@
+[package]
+name = "mp3totext-subtitles"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Check, retime, and convert SubRip subtitles from the command line"
+license = "MIT"
+homepage = "https://mp3totext.io/"
+repository = "https://github.com/cykk/mp3totext-subtitles"
+readme = "README.md"
+keywords = ["subtitles", "srt", "webvtt", "captions"]
+categories = ["command-line-utilities", "multimedia"]
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+tempfile = "3"
